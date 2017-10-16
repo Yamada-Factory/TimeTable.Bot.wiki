@@ -18,3 +18,4 @@ JavaScript
     /time_table/event   ：イベント追加  
     /task               ：課題表示  
     /task/add　         ：課題追加   
+    /task/add/cheack    : 課題追加確認
